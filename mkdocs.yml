@@ -1,4 +1,25 @@
 site_name: System Administration
+# Order of the tabs in the top bar. Page titles come from each page's
+# first heading (or its "title:" front matter), so they aren't repeated here.
+nav:
+  - index.md
+  - Git.md
+  - SSH and GPG:
+      - SSH_GPG.md
+      - GPG_everyday.md
+  - SysAdmin:
+      - SysAdmin/Arch.md
+      - SysAdmin/Cloud.md
+      - SysAdmin/Starter.md
+      - SysAdmin/Tools.md
+      - SysAdmin/Tweaks.md
+      - SysAdmin/bluetooth.md
+      - SysAdmin/bootable_usb.md
+      - SysAdmin/i3blocks.md
+      - SysAdmin/i3wm.md
+  - MkDocs.md
+  - Docker.md
+  - Links.md
 theme:
   # Setting up the logo and the favicon
   favicon: images/favicon.ico
